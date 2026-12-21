@@ -1,7 +1,7 @@
 <h1 align="center">Carlos Chinchilla Corbacho</h1>
 
 <p align="center">
-  <sub>ML ENGINEER · PHD CANDIDATE ON TESTING LLM AGENTS</sub>
+  <sub>SENIOR MACHINE LEARNING ENGINEER · PHD CANDIDATE ON TESTING LLM AGENTS</sub>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 <sub>BACKGROUND</sub>
 
 PhD candidate at the University of Salamanca, researching the testing of
-LLM-based and multi-agent systems. ML engineer in industry. *Trust, but Trace*
-covers the engineering side of that work: what survives between research papers
-and production systems.
+LLM-based and multi-agent systems. Senior machine learning engineer in
+industry. *Trust, but Trace* covers the engineering side of that work: what
+survives between research papers and production systems.
 
 <sub>PROJECTS</sub>
 
