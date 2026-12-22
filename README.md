@@ -41,7 +41,7 @@ survives between research papers and production systems.
 
 `v0.1.1`&nbsp; `pip install agentanvil`
 
-Contract-driven testing for LLM-based and multi-agent systems. Portable across runtimes.
+Contract-based testing for LLM agents, with deterministic record and replay. Early alpha.
 
 </td>
 <td width="50%" valign="top">
@@ -53,7 +53,7 @@ Contract-driven testing for LLM-based and multi-agent systems. Portable across r
   </picture>
 </a>
 
-`v0.5.0`&nbsp; `pip install agentloom`
+`v0.5.1`&nbsp; `pip install agentloom`
 
 Deterministic LLM workflow orchestration. You define the execution graph; the model only fills in content.
 
